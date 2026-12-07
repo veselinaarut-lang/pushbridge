@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "id": "idle",
+  "sequence": 0,
+  "status": "idle",
+  "command": "",
+  "timeout_seconds": 300
+}
