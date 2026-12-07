@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "id": "idle",
-  "sequence": 0,
-  "status": "idle",
-  "command": "",
-  "timeout_seconds": 300
+  "id": "second-phone-test-01",
+  "sequence": 1,
+  "status": "ready",
+  "command": "printf 'PUSHBRIDGE_SECOND_PHONE_OK\\n'; id; pwd",
+  "timeout_seconds": 30
 }
